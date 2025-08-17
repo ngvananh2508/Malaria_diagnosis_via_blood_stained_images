@@ -1,0 +1,12 @@
+{"time":"2025-08-17T16:00:52.874917106+07:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-17T16:00:54.001538208+07:00","level":"INFO","msg":"stream: created new stream","id":"e1c5co6o"}
+{"time":"2025-08-17T16:00:54.001571892+07:00","level":"INFO","msg":"stream: started","id":"e1c5co6o"}
+{"time":"2025-08-17T16:00:54.001586941+07:00","level":"INFO","msg":"writer: started","stream_id":"e1c5co6o"}
+{"time":"2025-08-17T16:00:54.001608672+07:00","level":"INFO","msg":"handler: started","stream_id":"e1c5co6o"}
+{"time":"2025-08-17T16:00:54.001624392+07:00","level":"INFO","msg":"sender: started","stream_id":"e1c5co6o"}
+{"time":"2025-08-17T16:01:06.719299761+07:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading output.log","runtime_seconds":0.707948206},{"desc":"uploading wandb-summary.json","runtime_seconds":0.707939139,"progress":"375B/375B"}],"total_operations":2}}
+{"time":"2025-08-17T16:01:07.83156504+07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-17T16:01:08.771813709+07:00","level":"INFO","msg":"stream: closing","id":"e1c5co6o"}
+{"time":"2025-08-17T16:01:08.771840179+07:00","level":"INFO","msg":"handler: closed","stream_id":"e1c5co6o"}
+{"time":"2025-08-17T16:01:08.771893491+07:00","level":"INFO","msg":"sender: closed","stream_id":"e1c5co6o"}
+{"time":"2025-08-17T16:01:08.771901857+07:00","level":"INFO","msg":"stream: closed","id":"e1c5co6o"}

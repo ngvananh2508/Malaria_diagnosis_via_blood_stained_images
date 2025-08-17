@@ -1,0 +1,8 @@
+{"time":"2025-08-16T22:21:47.526345203+07:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-16T22:21:48.334188633+07:00","level":"INFO","msg":"stream: created new stream","id":"7dzh1c5s"}
+{"time":"2025-08-16T22:21:48.334231845+07:00","level":"INFO","msg":"stream: started","id":"7dzh1c5s"}
+{"time":"2025-08-16T22:21:48.334262262+07:00","level":"INFO","msg":"handler: started","stream_id":"7dzh1c5s"}
+{"time":"2025-08-16T22:21:48.334284634+07:00","level":"INFO","msg":"writer: started","stream_id":"7dzh1c5s"}
+{"time":"2025-08-16T22:21:48.334291988+07:00","level":"INFO","msg":"sender: started","stream_id":"7dzh1c5s"}
+{"time":"2025-08-16T22:21:48.729039889+07:00","level":"ERROR","msg":"HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-08-16T22:21:48.729217925+07:00","level":"ERROR","msg":"runupserter: failed to init run","error":"returned error 404: {\"data\":{\"upsertBucket\":null},\"errors\":[{\"message\":\"entity Van-Anh Nguyen not found during upsertBucket\",\"path\":[\"upsertBucket\"]}]}"}

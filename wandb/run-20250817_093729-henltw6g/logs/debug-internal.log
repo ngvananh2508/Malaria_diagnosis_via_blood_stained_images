@@ -1,0 +1,7 @@
+{"time":"2025-08-17T09:37:29.336421588+07:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-17T09:37:29.894065949+07:00","level":"INFO","msg":"stream: created new stream","id":"henltw6g"}
+{"time":"2025-08-17T09:37:29.894100555+07:00","level":"INFO","msg":"stream: started","id":"henltw6g"}
+{"time":"2025-08-17T09:37:29.894124711+07:00","level":"INFO","msg":"writer: started","stream_id":"henltw6g"}
+{"time":"2025-08-17T09:37:29.894169307+07:00","level":"INFO","msg":"sender: started","stream_id":"henltw6g"}
+{"time":"2025-08-17T09:37:29.894169157+07:00","level":"INFO","msg":"handler: started","stream_id":"henltw6g"}
+{"time":"2025-08-17T09:37:33.095792365+07:00","level":"WARN","msg":"sender: sendUseArtifact: job builder disabled, skipping"}

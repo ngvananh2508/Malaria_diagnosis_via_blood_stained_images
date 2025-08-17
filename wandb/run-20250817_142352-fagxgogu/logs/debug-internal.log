@@ -1,0 +1,12 @@
+{"time":"2025-08-17T14:23:52.797014181+07:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-17T14:23:53.494923687+07:00","level":"INFO","msg":"stream: created new stream","id":"fagxgogu"}
+{"time":"2025-08-17T14:23:53.494975434+07:00","level":"INFO","msg":"stream: started","id":"fagxgogu"}
+{"time":"2025-08-17T14:23:53.494999669+07:00","level":"INFO","msg":"writer: started","stream_id":"fagxgogu"}
+{"time":"2025-08-17T14:23:53.495009862+07:00","level":"INFO","msg":"sender: started","stream_id":"fagxgogu"}
+{"time":"2025-08-17T14:23:53.495027211+07:00","level":"INFO","msg":"handler: started","stream_id":"fagxgogu"}
+{"time":"2025-08-17T14:24:13.743679578+07:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading config.yaml","runtime_seconds":0.296264235,"progress":"2.5KB/2.5KB"}],"total_operations":1}}
+{"time":"2025-08-17T14:24:13.798948454+07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-17T14:24:14.47651142+07:00","level":"INFO","msg":"stream: closing","id":"fagxgogu"}
+{"time":"2025-08-17T14:24:14.476539879+07:00","level":"INFO","msg":"handler: closed","stream_id":"fagxgogu"}
+{"time":"2025-08-17T14:24:14.4765838+07:00","level":"INFO","msg":"sender: closed","stream_id":"fagxgogu"}
+{"time":"2025-08-17T14:24:14.476592241+07:00","level":"INFO","msg":"stream: closed","id":"fagxgogu"}

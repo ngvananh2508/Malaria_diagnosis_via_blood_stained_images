@@ -1,0 +1,12 @@
+{"time":"2025-08-17T14:04:40.181813756+07:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-17T14:04:40.619635828+07:00","level":"INFO","msg":"stream: created new stream","id":"sqqaitwh"}
+{"time":"2025-08-17T14:04:40.619685763+07:00","level":"INFO","msg":"stream: started","id":"sqqaitwh"}
+{"time":"2025-08-17T14:04:40.619718386+07:00","level":"INFO","msg":"writer: started","stream_id":"sqqaitwh"}
+{"time":"2025-08-17T14:04:40.619927827+07:00","level":"INFO","msg":"handler: started","stream_id":"sqqaitwh"}
+{"time":"2025-08-17T14:04:40.619934209+07:00","level":"INFO","msg":"sender: started","stream_id":"sqqaitwh"}
+{"time":"2025-08-17T14:04:47.954359419+07:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading wandb-summary.json","runtime_seconds":0.701343038,"progress":"37B/37B"},{"desc":"uploading config.yaml","runtime_seconds":0.436354817,"progress":"2.3KB/2.3KB"}],"total_operations":2}}
+{"time":"2025-08-17T14:04:48.257737454+07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-17T14:04:48.68381744+07:00","level":"INFO","msg":"stream: closing","id":"sqqaitwh"}
+{"time":"2025-08-17T14:04:48.683856354+07:00","level":"INFO","msg":"handler: closed","stream_id":"sqqaitwh"}
+{"time":"2025-08-17T14:04:48.683919064+07:00","level":"INFO","msg":"sender: closed","stream_id":"sqqaitwh"}
+{"time":"2025-08-17T14:04:48.683941597+07:00","level":"INFO","msg":"stream: closed","id":"sqqaitwh"}

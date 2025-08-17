@@ -1,0 +1,12 @@
+{"time":"2025-08-17T13:52:45.270627643+07:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-17T13:52:45.70171596+07:00","level":"INFO","msg":"stream: created new stream","id":"tubdiy58"}
+{"time":"2025-08-17T13:52:45.701755787+07:00","level":"INFO","msg":"stream: started","id":"tubdiy58"}
+{"time":"2025-08-17T13:52:45.701833258+07:00","level":"INFO","msg":"writer: started","stream_id":"tubdiy58"}
+{"time":"2025-08-17T13:52:45.701853497+07:00","level":"INFO","msg":"handler: started","stream_id":"tubdiy58"}
+{"time":"2025-08-17T13:52:45.701868837+07:00","level":"INFO","msg":"sender: started","stream_id":"tubdiy58"}
+{"time":"2025-08-17T13:52:47.078044246+07:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading config.yaml","runtime_seconds":0.223315671,"progress":"1.6KB/1.6KB"}],"total_operations":1}}
+{"time":"2025-08-17T13:52:47.15548254+07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-17T13:52:47.585696045+07:00","level":"INFO","msg":"stream: closing","id":"tubdiy58"}
+{"time":"2025-08-17T13:52:47.585728618+07:00","level":"INFO","msg":"handler: closed","stream_id":"tubdiy58"}
+{"time":"2025-08-17T13:52:47.58584781+07:00","level":"INFO","msg":"sender: closed","stream_id":"tubdiy58"}
+{"time":"2025-08-17T13:52:47.585870815+07:00","level":"INFO","msg":"stream: closed","id":"tubdiy58"}

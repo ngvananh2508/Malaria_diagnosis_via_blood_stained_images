@@ -1,0 +1,12 @@
+{"time":"2025-08-17T17:36:12.398379682+07:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-17T17:36:13.109030095+07:00","level":"INFO","msg":"stream: created new stream","id":"8bcos2c1"}
+{"time":"2025-08-17T17:36:13.109062838+07:00","level":"INFO","msg":"stream: started","id":"8bcos2c1"}
+{"time":"2025-08-17T17:36:13.109080652+07:00","level":"INFO","msg":"writer: started","stream_id":"8bcos2c1"}
+{"time":"2025-08-17T17:36:13.109099058+07:00","level":"INFO","msg":"sender: started","stream_id":"8bcos2c1"}
+{"time":"2025-08-17T17:36:13.109118826+07:00","level":"INFO","msg":"handler: started","stream_id":"8bcos2c1"}
+{"time":"2025-08-17T17:40:44.645673586+07:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading Trained_CNN_model.keras","runtime_seconds":2.007261225,"progress":"3.0MB/53.5MB"},{"desc":"uploading artifact Trained_CNN_model","runtime_seconds":1.478243408,"subtasks":[{"desc":"Trained_CNN_model.keras","runtime_seconds":0.159101219,"progress":"400.0KB/53.5MB"}]},{"desc":"uploading output.log","runtime_seconds":0.63326104},{"desc":"uploading wandb-summary.json","runtime_seconds":0.63325074,"progress":"648B/648B"},{"desc":"uploading config.yaml","runtime_seconds":0.420279311,"progress":"2.1KB/2.1KB"}],"total_operations":5}}
+{"time":"2025-08-17T17:41:13.309244044+07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-17T17:41:13.771311893+07:00","level":"INFO","msg":"stream: closing","id":"8bcos2c1"}
+{"time":"2025-08-17T17:41:13.771335027+07:00","level":"INFO","msg":"handler: closed","stream_id":"8bcos2c1"}
+{"time":"2025-08-17T17:41:13.771384442+07:00","level":"INFO","msg":"sender: closed","stream_id":"8bcos2c1"}
+{"time":"2025-08-17T17:41:13.771396695+07:00","level":"INFO","msg":"stream: closed","id":"8bcos2c1"}

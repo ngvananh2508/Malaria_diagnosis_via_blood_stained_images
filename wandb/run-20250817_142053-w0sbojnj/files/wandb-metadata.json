@@ -1,0 +1,24 @@
+{
+  "os": "Linux-6.14.0-27-generic-x86_64-with-glibc2.39",
+  "python": "CPython 3.11.11",
+  "startedAt": "2025-08-17T07:20:53.077999Z",
+  "program": "/home/nguyen-van-anh/Desktop/Malaria-detection/Malaria_detection.ipynb",
+  "codePath": "Malaria_detection.ipynb",
+  "codePathLocal": "Malaria_detection.ipynb",
+  "email": "ngvananh25897@gmail.com",
+  "root": "/home/nguyen-van-anh/Desktop/Malaria-detection",
+  "host": "nguyen-van-anh-IdeaPad-5-Pro-16ACH6",
+  "executable": "/home/nguyen-van-anh/anaconda3/envs/tf/bin/python",
+  "cpu_count": 8,
+  "cpu_count_logical": 16,
+  "disk": {
+    "/": {
+      "total": "246572158976",
+      "used": "204930215936"
+    }
+  },
+  "memory": {
+    "total": "14495694848"
+  },
+  "writerId": "pw7855bc1r0dk1vg87crp39p3ycr69hu"
+}

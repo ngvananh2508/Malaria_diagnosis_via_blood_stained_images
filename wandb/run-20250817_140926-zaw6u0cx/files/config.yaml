@@ -1,0 +1,84 @@
+_wandb:
+    value:
+        cli_version: 0.21.1
+        e:
+            ldmqpyt0lw58sy8404135rxd4jhesep3:
+                codePath: Malaria_detection.ipynb
+                codePathLocal: Malaria_detection.ipynb
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "246572158976"
+                        used: "204924485632"
+                email: ngvananh25897@gmail.com
+                executable: /home/nguyen-van-anh/anaconda3/envs/tf/bin/python
+                gpu: NVIDIA GeForce RTX 3050 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 2048
+                      memoryTotal: "4294967296"
+                      name: NVIDIA GeForce RTX 3050 Laptop GPU
+                      uuid: GPU-9ae3e17c-4a03-adb2-4029-4f98e71a4b49
+                host: nguyen-van-anh-IdeaPad-5-Pro-16ACH6
+                memory:
+                    total: "14495694848"
+                os: Linux-6.14.0-27-generic-x86_64-with-glibc2.39
+                program: /home/nguyen-van-anh/Desktop/Malaria-detection/Malaria_detection.ipynb
+                python: CPython 3.11.11
+                root: /home/nguyen-van-anh/Desktop/Malaria-detection
+                startedAt: "2025-08-17T07:09:26.373506Z"
+                writerId: ldmqpyt0lw58sy8404135rxd4jhesep3
+        m: []
+        python_version: 3.11.11
+        t:
+            "1":
+                - 2
+                - 3
+                - 5
+                - 53
+                - 80
+            "2":
+                - 2
+                - 3
+                - 5
+                - 53
+                - 80
+            "3":
+                - 2
+                - 3
+                - 8
+                - 14
+            "4": 3.11.11
+            "5": 0.21.1
+            "8":
+                - 1
+            "10":
+                - 9
+                - 17
+            "12": 0.21.1
+            "13": linux-x86_64
+DROPOUT_RATE:
+    value: 0.1661001634577512
+IM_SIZE:
+    value: 224
+KERNEL_SIZE:
+    value: 3
+LEARNING_RATE:
+    value: 0.00650984029697537
+N_DENSE_1:
+    value: 16
+N_DENSE_2:
+    value: 32
+N_EPOCHS:
+    value: 1
+N_FILTERS:
+    value: 6
+N_STRIDES:
+    value: 1
+POOL_SIZE:
+    value: 224
+REGULARIZATION_RATE:
+    value: 0.08880883559314123

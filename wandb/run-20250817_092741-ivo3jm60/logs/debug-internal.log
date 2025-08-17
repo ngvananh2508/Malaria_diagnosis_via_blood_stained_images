@@ -1,0 +1,13 @@
+{"time":"2025-08-17T09:27:41.540540742+07:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-17T09:27:42.104447205+07:00","level":"INFO","msg":"stream: created new stream","id":"ivo3jm60"}
+{"time":"2025-08-17T09:27:42.104479286+07:00","level":"INFO","msg":"stream: started","id":"ivo3jm60"}
+{"time":"2025-08-17T09:27:42.104541206+07:00","level":"INFO","msg":"writer: started","stream_id":"ivo3jm60"}
+{"time":"2025-08-17T09:27:42.104557026+07:00","level":"INFO","msg":"handler: started","stream_id":"ivo3jm60"}
+{"time":"2025-08-17T09:27:42.104539012+07:00","level":"INFO","msg":"sender: started","stream_id":"ivo3jm60"}
+{"time":"2025-08-17T09:27:45.483442788+07:00","level":"WARN","msg":"sender: sendUseArtifact: job builder disabled, skipping"}
+{"time":"2025-08-17T09:28:57.154985377+07:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading config.yaml","runtime_seconds":0.191292474,"progress":"1.9KB/1.9KB"}],"total_operations":1}}
+{"time":"2025-08-17T09:28:57.253706053+07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-17T09:28:57.622440089+07:00","level":"INFO","msg":"stream: closing","id":"ivo3jm60"}
+{"time":"2025-08-17T09:28:57.62257538+07:00","level":"INFO","msg":"sender: closed","stream_id":"ivo3jm60"}
+{"time":"2025-08-17T09:28:57.624378855+07:00","level":"INFO","msg":"handler: closed","stream_id":"ivo3jm60"}
+{"time":"2025-08-17T09:28:57.624398573+07:00","level":"INFO","msg":"stream: closed","id":"ivo3jm60"}

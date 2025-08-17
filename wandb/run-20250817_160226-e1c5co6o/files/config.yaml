@@ -1,0 +1,73 @@
+_wandb:
+    value:
+        cli_version: 0.21.1
+        e:
+            iozy2n9y8qk608fg67smnxxo337yj5h3:
+                codePath: Malaria_detection.ipynb
+                codePathLocal: Malaria_detection.ipynb
+                email: ngvananh25897@gmail.com
+                executable: /home/nguyen-van-anh/anaconda3/envs/tf/bin/python
+                host: nguyen-van-anh-IdeaPad-5-Pro-16ACH6
+                os: Linux-6.14.0-27-generic-x86_64-with-glibc2.39
+                program: /home/nguyen-van-anh/Desktop/Malaria-detection/Malaria_detection.ipynb
+                python: CPython 3.11.11
+                root: /home/nguyen-van-anh/Desktop/Malaria-detection
+                startedAt: "2025-08-17T09:02:26.159772Z"
+                writerId: iozy2n9y8qk608fg67smnxxo337yj5h3
+        m:
+            - "1": epoch/epoch
+              "6":
+                - 3
+              "7": []
+            - "2": epoch/*
+              "5": 1
+              "6":
+                - 1
+              "7": []
+        python_version: 3.11.11
+        t:
+            "1":
+                - 2
+                - 3
+                - 5
+                - 53
+                - 80
+            "2":
+                - 2
+                - 3
+                - 5
+                - 53
+                - 80
+            "3":
+                - 2
+                - 7
+                - 14
+                - 38
+            "4": 3.11.11
+            "5": 0.21.1
+            "8":
+                - 1
+            "12": 0.21.1
+            "13": linux-x86_64
+DROPOUT_RATE:
+    value: 0.21798565740858392
+IM_SIZE:
+    value: 224
+KERNEL_SIZE:
+    value: 3
+LEARNING_RATE:
+    value: 0.0008918196686764079
+N_DENSE_1:
+    value: 16
+N_DENSE_2:
+    value: 16
+N_EPOCHS:
+    value: 1
+N_FILTERS:
+    value: 6
+N_STRIDES:
+    value: 1
+POOL_SIZE:
+    value: 224
+REGULARIZATION_RATE:
+    value: 0.05492635818618647

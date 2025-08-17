@@ -1,0 +1,12 @@
+{"time":"2025-08-17T09:51:00.81391604+07:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-17T09:51:01.510738016+07:00","level":"INFO","msg":"stream: created new stream","id":"unaa4kzr"}
+{"time":"2025-08-17T09:51:01.510783208+07:00","level":"INFO","msg":"stream: started","id":"unaa4kzr"}
+{"time":"2025-08-17T09:51:01.510810114+07:00","level":"INFO","msg":"writer: started","stream_id":"unaa4kzr"}
+{"time":"2025-08-17T09:51:01.510851098+07:00","level":"INFO","msg":"handler: started","stream_id":"unaa4kzr"}
+{"time":"2025-08-17T09:51:01.510860534+07:00","level":"INFO","msg":"sender: started","stream_id":"unaa4kzr"}
+{"time":"2025-08-17T09:51:16.886796881+07:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading output.log","runtime_seconds":0.661204663},{"desc":"uploading config.yaml","runtime_seconds":0.352945179,"progress":"1.9KB/1.9KB"}],"total_operations":2}}
+{"time":"2025-08-17T09:51:17.262453179+07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-17T09:51:17.742261477+07:00","level":"INFO","msg":"stream: closing","id":"unaa4kzr"}
+{"time":"2025-08-17T09:51:17.742293053+07:00","level":"INFO","msg":"handler: closed","stream_id":"unaa4kzr"}
+{"time":"2025-08-17T09:51:17.742353147+07:00","level":"INFO","msg":"sender: closed","stream_id":"unaa4kzr"}
+{"time":"2025-08-17T09:51:17.742374465+07:00","level":"INFO","msg":"stream: closed","id":"unaa4kzr"}

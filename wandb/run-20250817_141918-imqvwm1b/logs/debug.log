@@ -1,0 +1,34 @@
+2025-08-17 14:19:18,935 INFO    Thread-13 (_run_job):39651 [wandb_setup.py:_flush():80] Current SDK version is 0.21.1
+2025-08-17 14:19:18,935 INFO    Thread-13 (_run_job):39651 [wandb_setup.py:_flush():80] Configure stats pid to 39651
+2025-08-17 14:19:18,935 INFO    Thread-13 (_run_job):39651 [wandb_setup.py:_flush():80] Loading settings from /home/nguyen-van-anh/.config/wandb/settings
+2025-08-17 14:19:18,935 INFO    Thread-13 (_run_job):39651 [wandb_setup.py:_flush():80] Loading settings from /home/nguyen-van-anh/Desktop/Malaria-detection/wandb/settings
+2025-08-17 14:19:18,935 INFO    Thread-13 (_run_job):39651 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2025-08-17 14:19:18,935 INFO    Thread-13 (_run_job):39651 [wandb_init.py:setup_run_log_directory():703] Logging user logs to /home/nguyen-van-anh/Desktop/Malaria-detection/wandb/run-20250817_141918-imqvwm1b/logs/debug.log
+2025-08-17 14:19:18,935 INFO    Thread-13 (_run_job):39651 [wandb_init.py:setup_run_log_directory():704] Logging internal logs to /home/nguyen-van-anh/Desktop/Malaria-detection/wandb/run-20250817_141918-imqvwm1b/logs/debug-internal.log
+2025-08-17 14:19:18,935 INFO    Thread-13 (_run_job):39651 [wandb_init.py:monkeypatch_ipython():622] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x750286f436d0>
+2025-08-17 14:19:18,935 INFO    Thread-13 (_run_job):39651 [wandb_init.py:init():830] calling init triggers
+2025-08-17 14:19:18,935 INFO    Thread-13 (_run_job):39651 [wandb_init.py:init():835] wandb.init called with sweep_config: {'DROPOUT_RATE': 0.2187834558293564, 'IM_SIZE': 224, 'KERNEL_SIZE': 3, 'LEARNING_RATE': 0.001125405749345299, 'N_DENSE_1': 32, 'N_DENSE_2': 32, 'N_EPOCHS': 1, 'N_FILTERS': 6, 'N_STRIDES': 1, 'POOL_SIZE': 224, 'REGULARIZATION_RATE': 0.0238665904667039}
+config: {'_wandb': {}}
+2025-08-17 14:19:18,935 INFO    Thread-13 (_run_job):39651 [wandb_init.py:init():871] starting backend
+2025-08-17 14:19:19,137 INFO    Thread-13 (_run_job):39651 [wandb_init.py:init():874] sending inform_init request
+2025-08-17 14:19:19,138 INFO    Thread-13 (_run_job):39651 [wandb_init.py:init():882] backend started and connected
+2025-08-17 14:19:19,139 INFO    Thread-13 (_run_job):39651 [wandb_run.py:_config_callback():1380] config_cb None None {'DROPOUT_RATE': 0.2187834558293564, 'IM_SIZE': 224, 'KERNEL_SIZE': 3, 'LEARNING_RATE': 0.001125405749345299, 'N_DENSE_1': 32, 'N_DENSE_2': 32, 'N_EPOCHS': 1, 'N_FILTERS': 6, 'N_STRIDES': 1, 'POOL_SIZE': 224, 'REGULARIZATION_RATE': 0.0238665904667039}
+2025-08-17 14:19:19,140 INFO    Thread-13 (_run_job):39651 [wandb_run.py:_label_probe_notebook():1318] probe notebook
+2025-08-17 14:19:19,141 INFO    Thread-13 (_run_job):39651 [wandb_init.py:init():953] updated telemetry
+2025-08-17 14:19:19,141 INFO    Thread-13 (_run_job):39651 [wandb_init.py:init():977] communicating run to backend with 90.0 second timeout
+2025-08-17 14:19:19,927 INFO    Thread-13 (_run_job):39651 [wandb_init.py:init():1029] starting run threads in backend
+2025-08-17 14:19:20,015 INFO    Thread-13 (_run_job):39651 [wandb_run.py:_console_start():2494] atexit reg
+2025-08-17 14:19:20,015 INFO    Thread-13 (_run_job):39651 [wandb_run.py:_redirect():2342] redirect: wrap_raw
+2025-08-17 14:19:20,015 INFO    Thread-13 (_run_job):39651 [wandb_run.py:_redirect():2411] Wrapping output streams.
+2025-08-17 14:19:20,015 INFO    Thread-13 (_run_job):39651 [wandb_run.py:_redirect():2434] Redirects installed.
+2025-08-17 14:19:20,015 INFO    Thread-13 (_run_job):39651 [wandb_init.py:init():1075] run started, returning control to user process
+2025-08-17 14:20:41,071 INFO    Thread-13 (_run_job):39651 [wandb_run.py:_finish():2260] finishing run ngvananh25897-sims/uncategorized/imqvwm1b
+2025-08-17 14:20:41,071 INFO    Thread-13 (_run_job):39651 [jupyter.py:save_history():480] not saving jupyter history
+2025-08-17 14:20:41,072 INFO    Thread-13 (_run_job):39651 [jupyter.py:save_ipynb():404] not saving jupyter notebook
+2025-08-17 14:20:41,072 INFO    Thread-13 (_run_job):39651 [wandb_init.py:_jupyter_teardown():607] cleaning up jupyter logic
+2025-08-17 14:20:41,072 INFO    Thread-13 (_run_job):39651 [wandb_run.py:_atexit_cleanup():2459] got exitcode: 0
+2025-08-17 14:20:41,072 INFO    Thread-13 (_run_job):39651 [wandb_run.py:_restore():2441] restore
+2025-08-17 14:20:41,072 INFO    Thread-13 (_run_job):39651 [wandb_run.py:_restore():2447] restore done
+2025-08-17 14:20:42,411 INFO    Thread-13 (_run_job):39651 [wandb_run.py:_footer_history_summary_info():3895] rendering history
+2025-08-17 14:20:42,411 INFO    Thread-13 (_run_job):39651 [wandb_run.py:_footer_history_summary_info():3927] rendering summary
+2025-08-17 14:20:42,413 INFO    Thread-13 (_run_job):39651 [wandb_run.py:_footer_sync_info():3856] logging synced files

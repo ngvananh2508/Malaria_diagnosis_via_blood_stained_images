@@ -1,0 +1,36 @@
+{
+  "os": "Linux-6.14.0-27-generic-x86_64-with-glibc2.39",
+  "python": "CPython 3.11.11",
+  "startedAt": "2025-08-17T09:50:37.427989Z",
+  "program": "/home/nguyen-van-anh/Desktop/Malaria-detection/Malaria_detection.ipynb",
+  "codePath": "Malaria_detection.ipynb",
+  "codePathLocal": "Malaria_detection.ipynb",
+  "email": "ngvananh25897@gmail.com",
+  "root": "/home/nguyen-van-anh/Desktop/Malaria-detection",
+  "host": "nguyen-van-anh-IdeaPad-5-Pro-16ACH6",
+  "executable": "/home/nguyen-van-anh/anaconda3/envs/tf/bin/python",
+  "cpu_count": 8,
+  "cpu_count_logical": 16,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "246572158976",
+      "used": "205404524544"
+    }
+  },
+  "memory": {
+    "total": "14495686656"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "memoryTotal": "4294967296",
+      "cudaCores": 2048,
+      "architecture": "Ampere",
+      "uuid": "GPU-9ae3e17c-4a03-adb2-4029-4f98e71a4b49"
+    }
+  ],
+  "cudaVersion": "12.8",
+  "writerId": "91dx6819n4mgz7vh9fiwzwmmlvgl41bb"
+}

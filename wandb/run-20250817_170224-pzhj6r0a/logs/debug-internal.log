@@ -1,0 +1,12 @@
+{"time":"2025-08-17T17:02:24.40183577+07:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-17T17:02:25.099875205+07:00","level":"INFO","msg":"stream: created new stream","id":"pzhj6r0a"}
+{"time":"2025-08-17T17:02:25.099944527+07:00","level":"INFO","msg":"stream: started","id":"pzhj6r0a"}
+{"time":"2025-08-17T17:02:25.100010272+07:00","level":"INFO","msg":"handler: started","stream_id":"pzhj6r0a"}
+{"time":"2025-08-17T17:02:25.101090758+07:00","level":"INFO","msg":"writer: started","stream_id":"pzhj6r0a"}
+{"time":"2025-08-17T17:02:25.101094345+07:00","level":"INFO","msg":"sender: started","stream_id":"pzhj6r0a"}
+{"time":"2025-08-17T17:10:07.079496978+07:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading Trained_CNN_model.keras","runtime_seconds":1.760056303,"progress":"3.7MB/53.5MB"},{"desc":"uploading artifact Trained_CNN_model","runtime_seconds":1.3942296220000001,"subtasks":[{"desc":"Trained_CNN_model.keras","runtime_seconds":0.255882238,"progress":"976.0KB/53.5MB"}]}],"total_operations":2}}
+{"time":"2025-08-17T17:10:32.380931721+07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-17T17:10:32.761427324+07:00","level":"INFO","msg":"stream: closing","id":"pzhj6r0a"}
+{"time":"2025-08-17T17:10:32.761468851+07:00","level":"INFO","msg":"handler: closed","stream_id":"pzhj6r0a"}
+{"time":"2025-08-17T17:10:32.761602204+07:00","level":"INFO","msg":"sender: closed","stream_id":"pzhj6r0a"}
+{"time":"2025-08-17T17:10:32.761637174+07:00","level":"INFO","msg":"stream: closed","id":"pzhj6r0a"}

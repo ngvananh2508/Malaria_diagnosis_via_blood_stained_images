@@ -1,0 +1,12 @@
+{"time":"2025-08-17T13:58:53.770295063+07:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-17T13:58:55.048128114+07:00","level":"INFO","msg":"stream: created new stream","id":"qdl0g2li"}
+{"time":"2025-08-17T13:58:55.048161357+07:00","level":"INFO","msg":"stream: started","id":"qdl0g2li"}
+{"time":"2025-08-17T13:58:55.048187537+07:00","level":"INFO","msg":"writer: started","stream_id":"qdl0g2li"}
+{"time":"2025-08-17T13:58:55.048201463+07:00","level":"INFO","msg":"sender: started","stream_id":"qdl0g2li"}
+{"time":"2025-08-17T13:58:55.048190963+07:00","level":"INFO","msg":"handler: started","stream_id":"qdl0g2li"}
+{"time":"2025-08-17T13:59:02.26648054+07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-17T13:59:02.32054107+07:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading summary","runtime_seconds":0.053979687}],"total_operations":1}}
+{"time":"2025-08-17T13:59:02.840439829+07:00","level":"INFO","msg":"stream: closing","id":"qdl0g2li"}
+{"time":"2025-08-17T13:59:02.840473232+07:00","level":"INFO","msg":"handler: closed","stream_id":"qdl0g2li"}
+{"time":"2025-08-17T13:59:02.840524178+07:00","level":"INFO","msg":"sender: closed","stream_id":"qdl0g2li"}
+{"time":"2025-08-17T13:59:02.840536572+07:00","level":"INFO","msg":"stream: closed","id":"qdl0g2li"}

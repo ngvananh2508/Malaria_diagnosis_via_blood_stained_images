@@ -1,0 +1,1 @@
+{"epoch/auc":0.6624038219451904,"epoch/fp":574,"epoch/accuracy":0.6137930750846863,"_step":0,"epoch/epoch":0,"epoch/tn":783,"epoch/precision":0.6126855611801147,"epoch/fn":490,"_runtime":11,"_wandb":{"runtime":11},"epoch/tp":908,"epoch/loss":0.6777833104133606,"epoch/learning_rate":0.0010000000474974513,"epoch/recall":0.6494992971420288,"_timestamp":1.7554212657136478e+09}

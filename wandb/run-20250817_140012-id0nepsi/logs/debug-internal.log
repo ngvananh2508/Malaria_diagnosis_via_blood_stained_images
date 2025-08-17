@@ -1,0 +1,12 @@
+{"time":"2025-08-17T14:00:12.373241267+07:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-17T14:00:12.930329946+07:00","level":"INFO","msg":"stream: created new stream","id":"id0nepsi"}
+{"time":"2025-08-17T14:00:12.930388577+07:00","level":"INFO","msg":"stream: started","id":"id0nepsi"}
+{"time":"2025-08-17T14:00:12.930408284+07:00","level":"INFO","msg":"handler: started","stream_id":"id0nepsi"}
+{"time":"2025-08-17T14:00:12.930414446+07:00","level":"INFO","msg":"writer: started","stream_id":"id0nepsi"}
+{"time":"2025-08-17T14:00:12.930417382+07:00","level":"INFO","msg":"sender: started","stream_id":"id0nepsi"}
+{"time":"2025-08-17T14:00:21.450047424+07:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading output.log","runtime_seconds":0.721077518},{"desc":"uploading config.yaml","runtime_seconds":0.472883152,"progress":"2.3KB/2.3KB"}],"total_operations":2}}
+{"time":"2025-08-17T14:00:21.737133563+07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-17T14:00:22.135710932+07:00","level":"INFO","msg":"stream: closing","id":"id0nepsi"}
+{"time":"2025-08-17T14:00:22.135737242+07:00","level":"INFO","msg":"handler: closed","stream_id":"id0nepsi"}
+{"time":"2025-08-17T14:00:22.135827513+07:00","level":"INFO","msg":"sender: closed","stream_id":"id0nepsi"}
+{"time":"2025-08-17T14:00:22.135845037+07:00","level":"INFO","msg":"stream: closed","id":"id0nepsi"}

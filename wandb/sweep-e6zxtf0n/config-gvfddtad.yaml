@@ -1,0 +1,24 @@
+wandb_version: 1
+
+DROPOUT_RATE:
+  value: 0.2971848838799393
+IM_SIZE:
+  value: 224
+KERNEL_SIZE:
+  value: 3
+LEARNING_RATE:
+  value: 0.009001682110827148
+N_DENSE_1:
+  value: 128
+N_DENSE_2:
+  value: 16
+N_EPOCHS:
+  value: 1
+N_FILTERS:
+  value: 6
+N_STRIDES:
+  value: 1
+POOL_SIZE:
+  value: 224
+REGULARIZATION_RATE:
+  value: 0.03804976119933704

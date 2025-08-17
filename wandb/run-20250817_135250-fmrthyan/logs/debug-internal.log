@@ -1,0 +1,12 @@
+{"time":"2025-08-17T13:52:50.506482313+07:00","level":"INFO","msg":"stream: starting","core version":"0.21.1"}
+{"time":"2025-08-17T13:52:51.058727405+07:00","level":"INFO","msg":"stream: created new stream","id":"fmrthyan"}
+{"time":"2025-08-17T13:52:51.058779847+07:00","level":"INFO","msg":"stream: started","id":"fmrthyan"}
+{"time":"2025-08-17T13:52:51.058823081+07:00","level":"INFO","msg":"writer: started","stream_id":"fmrthyan"}
+{"time":"2025-08-17T13:52:51.058832349+07:00","level":"INFO","msg":"sender: started","stream_id":"fmrthyan"}
+{"time":"2025-08-17T13:52:51.058857498+07:00","level":"INFO","msg":"handler: started","stream_id":"fmrthyan"}
+{"time":"2025-08-17T13:52:52.473267189+07:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading wandb-metadata.json","runtime_seconds":0.802172291,"progress":"576B/576B"},{"desc":"uploading output.log","runtime_seconds":0.319775567},{"desc":"uploading wandb-summary.json","runtime_seconds":0.319762932,"progress":"37B/37B"},{"desc":"uploading config.yaml","runtime_seconds":0.074029288,"progress":"1.6KB/1.6KB"}],"total_operations":4}}
+{"time":"2025-08-17T13:52:53.183706899+07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-17T13:52:53.614344462+07:00","level":"INFO","msg":"stream: closing","id":"fmrthyan"}
+{"time":"2025-08-17T13:52:53.61436908+07:00","level":"INFO","msg":"handler: closed","stream_id":"fmrthyan"}
+{"time":"2025-08-17T13:52:53.614413406+07:00","level":"INFO","msg":"sender: closed","stream_id":"fmrthyan"}
+{"time":"2025-08-17T13:52:53.614421232+07:00","level":"INFO","msg":"stream: closed","id":"fmrthyan"}
